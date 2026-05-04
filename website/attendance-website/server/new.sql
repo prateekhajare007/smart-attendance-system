@@ -1,0 +1,6 @@
+CREATE TABLE new (
+    F_name VARCHAR(255) NOT NULL,
+    L_name VARCHAR(255) NOT NULL,
+    age INT NOT NULL,
+    city VARCHAR(255) NOT NULL
+);
